@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Course Catalog - Learn & Grow</title>
+
+  <!-- Google Fonts: Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+
+<body>
+
+  <header class="main-header">
+    <div class="container header-content">
+      <div class="logo">
+        <i class="fa-solid fa-graduation-cap"></i>
+        <h1>LearnHub</h1>
+      </div>
+      <div class="search-bar">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" id="search" placeholder="Search courses...">
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="status-bar">
+      <h4 id="course-count">Loading courses...</h4>
+    </div>
+
+    <!-- Top Rated Section -->
+    <section class="top-rated-section">
+      <div class="section-header">
+        <h2><i class="fa-solid fa-star"></i> Top Rated Course</h2>
+      </div>
+      <div id="top-course-container">
+        <!-- Top rated course will be injected here -->
+      </div>
+    </section>
+
+    <!-- All Courses Section -->
+    <section class="all-courses-section">
+      <div class="section-header">
+        <h2><i class="fa-solid fa-layer-group"></i> All Courses</h2>
+      </div>
+      <div id="course-container" class="grid-container">
+        <!-- Courses will be injected here -->
+      </div>
+    </section>
+  </main>
+
+  <footer class="main-footer">
+    <p>&copy; 2024 LearnHub. All rights reserved.</p>
+  </footer>
+
+</body>
+
+</html>
